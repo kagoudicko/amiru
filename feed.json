@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Kagou Dicko | Climate &amp; Geospatial Research",
+    "description": "",
+    "home_page_url": "https://kagoudicko.github.io/amiru",
+    "feed_url": "https://kagoudicko.github.io/amiru/feed.json",
+    "user_comment": "",
+    "icon": "https://kagoudicko.github.io/amiru/media/website/kagou-dicko-logo.svg",
+    "author": {
+        "name": "Kagou Dicko"
+    },
+    "items": [
+    ]
+}

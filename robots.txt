@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://kagoudicko.github.io/amiru/sitemap.xml
